@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Favorite Place - Boracay</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+  body { font-family: Arial, Helvetica, sans-serif; color: #223; line-height: 1.6; background: #f4f9fb; }
+
+  /* HEADER */
+  #header { background: linear-gradient(135deg, #0077b6, #00b4d8); color: #fff; text-align: center; padding: 30px 15px 20px; }
+  .logo { font-size: 2.2rem; font-weight: bold; letter-spacing: 2px; }
+  .site-title { font-size: 1.8rem; margin-top: 5px; }
+  .subtitle { font-style: italic; opacity: .9; margin-bottom: 15px; }
+
+  /* NAV (div-based) */
+  .navbar { background: #023e8a; position: sticky; top: 0; z-index: 10; display: flex; justify-content: center; flex-wrap: wrap; }
+  .navbar a { color: #fff; text-decoration: none; padding: 16px 28px; font-weight: bold; transition: background .3s; }
+  .navbar a:hover { background: #00b4d8; }
+
+  /* SECTIONS (divs) */
+  .content-block { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+  .content-block h2 { color: #0077b6; border-bottom: 3px solid #00b4d8; display: inline-block; margin-bottom: 20px; }
+  .content-block p { margin-bottom: 15px; text-align: justify; }
+  .alt { background: #fff; max-width: none; }
+  .alt .inner { max-width: 1000px; margin: 0 auto; }
+
+  /* HOME */
+  .featured { width: 100%; height: 320px; object-fit: cover; border-radius: 10px; margin: 15px 0; }
+  .welcome { font-size: 1.3rem; font-weight: bold; color: #023e8a; }
+
+  /* GALLERY */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .photo { background: #fff; border-radius: 10px; overflow: hidden; box-shadow: 0 3px 8px rgba(0,0,0,.15); }
+  .photo .frame { overflow: hidden; }
+  .photo img { width: 100%; height: 220px; object-fit: cover; display: block; transition: transform .4s, filter .4s; }
+  .photo:hover img { transform: scale(1.12); filter: brightness(1.1); }
+  .photo:hover { box-shadow: 0 8px 18px rgba(0,0,0,.3); }
+  .caption { padding: 10px; text-align: center; font-weight: bold; color: #023e8a; }
+
+  /* CONTACT */
+  .form-row { margin-bottom: 15px; }
+  .form-row label { display: block; font-weight: bold; margin-bottom: 5px; }
+  .form-row input, .form-row textarea { width: 100%; padding: 10px; border: 1px solid #90e0ef; border-radius: 6px; font-size: 1rem; font-family: inherit; }
+  .form-row input:focus, .form-row textarea:focus { outline: 2px solid #00b4d8; }
+  .btn { padding: 10px 28px; border: none; border-radius: 6px; font-size: 1rem; cursor: pointer; color: #fff; margin-right: 10px; transition: opacity .3s; }
+  .btn:hover { opacity: .8; }
+  .submit { background: #0077b6; }
+  .reset { background: #6c757d; }
+
+  /* FOOTER (div-based) */
+  #footer { background: #023e8a; color: #fff; text-align: center; padding: 25px 15px; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div id="header">
+  <div class="logo">&#127965; BORACAY</div>
+  <div class="site-title">My Favorite Place: Boracay Island</div>
+  <div class="subtitle">Where the white sand meets paradise</div>
+</div>
+
+<!-- NAVIGATION -->
+<div class="navbar">
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HOME -->
+<div id="home" class="content-block">
+  <h2>Home</h2>
+  <div class="welcome">Welcome to my favorite place!</div>
+  <img class="featured" alt="Featured view of Boracay"
+       src="images/images.jpeg">
+  <p>Boracay is a small island in the Philippines known for its powder-white sand, clear turquoise water, and glowing sunsets. This website shares why this island holds a special place in my heart.</p>
+</div>
+
+<!-- ABOUT -->
+<div id="about" class="content-block alt">
+  <div class="inner">
+    <h2>About</h2>
+    <p><strong>Location:</strong> Boracay is located off the northwest tip of Panay Island in Aklan, Philippines. It is about 7 kilometers long and is famous for White Beach, which stretches for around four kilometers along the western shore.</p>
+    <p><strong>History:</strong> The island was originally home to the Ati people. In the 1970s, travelers discovered its beauty and it slowly grew into a world-famous tourist destination. In 2018 it was temporarily closed for rehabilitation, and it reopened with stricter environmental rules.</p>
+    <p><strong>Why I like it:</strong> I love Boracay for its relaxing atmosphere, friendly people, and delicious food. Watching the sunset on the beach with family is a memory I will always treasure, and it reminds me to slow down and appreciate simple things.</p>
+  </div>
+</div>
+
+<!-- GALLERY -->
+<div id="gallery" class="content-block">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <div class="photo"><div class="frame"><img alt="White Beach" src="images/images1.jpeg"></div><div class="caption">White Beach</div></div>
+    <div class="photo"><div class="frame"><img alt="Sunset" src="images/images2.jpeg"></div><div class="caption">Golden Sunset</div></div>
+    <div class="photo"><div class="frame"><img alt="Island Boats" src="images/caption.jpg"></div><div class="caption">Paraw Sailing Boats</div></div>
+    <div class="photo"><div class="frame"><img alt="Puka Shell Beach" src="images/image3.jpg"></div><div class="caption">Puka Shell Beach</div></div>
+    <div class="photo"><div class="frame"><img alt="Island Hopping" src="images/images4.jpeg"></div><div class="caption">Island Hopping</div></div>
+    <div class="photo"><div class="frame"><img alt="Night Life" src="images/images5.webp"></div><div class="caption">Beachfront at Night</div></div>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<div id="contact" class="content-block alt">
+  <div class="inner">
+    <h2>Contact</h2>
+    <form action="#" method="post">
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn submit">Submit</button>
+      <button type="reset" class="btn reset">Reset</button>
+    </form>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div id="footer">
+  <div>Student Name: Solano, Elijah Shaun M.</div>
+  <div>Course and Section: BSCS 1 CS - B</div>
+  <div>&copy; <span id="year">2026</span> My Favorite Place. All rights reserved.</div>
+</div>
+
+<img src="images/ss1.jpg" >
+<img src="images/ss2.jpg" >
+<img src="images/ss3.jpg" >
+<img src="images/ss4.jpg" >
+<img src="images/ss5.jpg" >
+<img src="images/ss6.jpg" >
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
